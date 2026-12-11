@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 340" width="280" height="340">
+  <rect width="280" height="340" rx="14" fill="#ffffff" stroke="#dee2e6" stroke-width="2"/>
+  <!-- Header QRIS -->
+  <rect x="0" y="0" width="280" height="54" rx="14" fill="#212529"/>
+  <rect x="0" y="40" width="280" height="14" fill="#212529"/>
+  <text x="140" y="25" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#0dcaf0">QRIS</text>
+  <text x="140" y="43" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#adb5bd">Quick Response Code Indonesian Standard</text>
+
+  <!-- Nama Merchant -->
+  <text x="140" y="76" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#212529">DESKGEAR STORE ID</text>
+  <text x="140" y="92" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#6c757d">NMID: ID1020030040506</text>
+
+  <!-- Frame QR Code -->
+  <rect x="50" y="106" width="180" height="180" rx="8" fill="#ffffff" stroke="#212529" stroke-width="2"/>
+
+  <!-- Finder Pattern Kiri Atas -->
+  <rect x="64" y="120" width="42" height="42" fill="#212529"/>
+  <rect x="70" y="126" width="30" height="30" fill="#ffffff"/>
+  <rect x="76" y="132" width="18" height="18" fill="#212529"/>
+
+  <!-- Finder Pattern Kanan Atas -->
+  <rect x="174" y="120" width="42" height="42" fill="#212529"/>
+  <rect x="180" y="126" width="30" height="30" fill="#ffffff"/>
+  <rect x="186" y="132" width="18" height="18" fill="#212529"/>
+
+  <!-- Finder Pattern Kiri Bawah -->
+  <rect x="64" y="230" width="42" height="42" fill="#212529"/>
+  <rect x="70" y="236" width="30" height="30" fill="#ffffff"/>
+  <rect x="76" y="242" width="18" height="18" fill="#212529"/>
+
+  <!-- Modul QR Simulasi (Visual QRIS Statis) -->
+  <g fill="#212529">
+    <rect x="116" y="120" width="10" height="10"/>
+    <rect x="136" y="120" width="10" height="10"/>
+    <rect x="156" y="120" width="10" height="10"/>
+    <rect x="126" y="132" width="10" height="10"/>
+    <rect x="146" y="132" width="18" height="10"/>
+    <rect x="116" y="144" width="20" height="10"/>
+    <rect x="146" y="144" width="10" height="10"/>
+    <rect x="126" y="156" width="10" height="10"/>
+    <rect x="156" y="156" width="10" height="10"/>
+
+    <rect x="64" y="174" width="10" height="10"/>
+    <rect x="84" y="174" width="20" height="10"/>
+    <rect x="116" y="174" width="10" height="20"/>
+    <rect x="136" y="174" width="10" height="10"/>
+    <rect x="156" y="174" width="20" height="10"/>
+    <rect x="186" y="174" width="10" height="10"/>
+    <rect x="206" y="174" width="10" height="20"/>
+
+    <rect x="74" y="186" width="10" height="18"/>
+    <rect x="94" y="186" width="10" height="10"/>
+    <rect x="136" y="186" width="20" height="20"/>
+    <rect x="166" y="186" width="10" height="18"/>
+    <rect x="186" y="186" width="10" height="10"/>
+
+    <rect x="64" y="206" width="10" height="12"/>
+    <rect x="94" y="206" width="18" height="12"/>
+    <rect x="122" y="206" width="10" height="12"/>
+    <rect x="176" y="206" width="18" height="12"/>
+    <rect x="206" y="206" width="10" height="12"/>
+
+    <rect x="116" y="230" width="18" height="10"/>
+    <rect x="146" y="230" width="10" height="18"/>
+    <rect x="166" y="230" width="20" height="10"/>
+    <rect x="196" y="230" width="20" height="10"/>
+    <rect x="126" y="244" width="10" height="14"/>
+    <rect x="166" y="244" width="10" height="10"/>
+    <rect x="186" y="244" width="18" height="18"/>
+    <rect x="116" y="262" width="24" height="10"/>
+    <rect x="152" y="262" width="24" height="10"/>
+    <rect x="206" y="262" width="10" height="10"/>
+  </g>
+
+  <!-- Footer QRIS -->
+  <text x="140" y="308" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#212529">Scan via GoPay, OVO, DANA, ShopeePay &amp; M-Banking</text>
+  <text x="140" y="324" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#6c757d">Simulasi QRIS Statis - DeskGear Store</text>
+</svg>
